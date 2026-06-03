@@ -1,0 +1,9 @@
+.env
+
+chroma_store_news/
+chroma_store_openai/
+faiss_store_openai.pkl
+
+notebooks/
+
+package-lock.json
